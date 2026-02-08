@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(yes:*)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(git add:*)",
+      "Bash(git init:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\n[1단계] 프로젝트 초기화 및 기본 설정\n\n- Next.js 15 프로젝트 생성 \\(TypeScript, Tailwind CSS, App Router\\)\n- 필수 패키지 설치: jsonwebtoken, bcryptjs, multer\n- 타입 정의 패키지 설치\n- 프로젝트 폴더 구조 설정\n- .env.local 파일 생성 및 JWT_SECRET 설정\n- 기본 페이지 및 레이아웃 구현\n- 빌드 성공\n\nCo-Authored-By: Claude Sonnet 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
+    ]
+  }
+}
